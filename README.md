@@ -1,5 +1,9 @@
 # 💫 About Me:
-I'm a Computer Science graduate (B.Tech, May 2026) with a strong foundation in full-stack development, Python, and machine learning. I enjoy building end-to-end applications — from data pipelines to deployable ML systems — backed by a solid grasp of data structures and algorithms.<br>- 🌱 Exploring **machine learning**, **NLP**, and **cybersecurity**<br>- 💡 Interested in high-impact engineering roles where I can build practical, real-world ML/software solutions<br>**Soft Skills:** Problem Solving, Team Collaboration, Effective Communication, Agile Methodologies
+B.Tech Computer Science graduate (Jamia Hamdard, 2026, CGPA 8.45) with a strong foundation in Python, SQL and REST 
+APIs, focused on LLM-powered applications: prompt engineering, structured outputs and output evaluation. Proficient in 
+JavaScript, React and the OpenAI API. Keen to build LLM agents, RAG pipelines, embeddings, semantic search and ranking 
+for AI hiring products, and ship reliable backend features. Eager to apply software development and AI knowledge to 
+build scalable, intelligent applications while continuously learning and growing in a professional environment. 
 
 
 ## 🌐 Socials:
